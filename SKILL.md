@@ -128,7 +128,6 @@ x ps --json | jq '.[] | select(.USER == "root")'
 
 ## Related
 
-- [Back to x-cmd Skill](../../SKILL.md)
 - [x-cmd ps module](https://x-cmd.com/mod/ps)
 - [x-cmd csv module](https://x-cmd.com/mod/csv) - CSV processing
 - Native `ps(1)` manual page
