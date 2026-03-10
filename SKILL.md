@@ -4,15 +4,15 @@ description: |
   Enhanced `ps` process viewer with interactive UI, fzf support, 
   AI filtering, and CSV/JSON/TSV output formats.
   
-  **Requires x-cmd**: Use x-cmd skill to install and use x-cmd,
-  see https://x-cmd.com/llms.txt . Note: load x-cmd with `. ~/.x-cmd.root/X` before use.
+  **Dependency**: This is an x-cmd module. Install x-cmd first (see x-cmd skill for installation options).
+  see x-cmd skill for installation.
 
 license: Apache-2.0
 compatibility: POSIX Shell
 
 metadata:
   author: Li Junhao
-  version: "0.0.1"
+  version: "1.0.0"
   category: x-cmd-extension
   tags: [x-cmd, process, ps, monitoring, fzf]
 ---
@@ -128,6 +128,4 @@ x ps --json | jq '.[] | select(.USER == "root")'
 
 ## Related
 
-- [x-cmd ps module](https://x-cmd.com/mod/ps)
-- [x-cmd csv module](https://x-cmd.com/mod/csv) - CSV processing
 - Native `ps(1)` manual page
